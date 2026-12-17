@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbearia Imperial</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">BARBEARIA <span>IMPERIAL</span></div>
+  <button class="menu-celular" onclick="document.querySelector('nav').classList.toggle('aberto')">☰</button>
+  <nav onclick="this.classList.remove('aberto')">
+    <a href="#inicio">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#barbeiros">Barbeiros</a>
+    <a href="#agendar" class="botao-menu">Agendar</a>
+  </nav>
+</header>
+
+<section id="inicio" class="inicio">
+  <p class="detalhe">✂ TRADIÇÃO E PRECISÃO</p>
+  <h1>Entre comum.<br><span>Saia Imperial.</span></h1>
+  <p class="texto">Corte, barba e acabamento de outro nível, em um ambiente feito pra você sair renovado.</p>
+  <a href="#agendar" class="botao">AGENDAR HORÁRIO</a>
+</section>
+
+<section id="servicos" class="secao">
+  <p class="detalhe">NOSSOS SERVIÇOS</p>
+  <h2>Escolha seu <span>estilo</span></h2>
+  <div class="grade">
+    <div class="card"><h3>Corte Imperial</h3><p>Degradê, social ou tesoura, com acabamento na navalha.</p><div class="preco">R$ 45</div></div>
+    <div class="card"><h3>Barba Real</h3><p>Modelagem, toalha quente e óleo finalizador.</p><div class="preco">R$ 35</div></div>
+    <div class="card destaque"><p class="selo">MAIS PEDIDO</p><h3>Combo Imperial</h3><p>Corte + barba, o visual completo.</p><div class="preco">R$ 70</div></div>
+    <div class="card"><h3>Pezinho</h3><p>Contorno e limpeza do acabamento.</p><div class="preco">R$ 20</div></div>
+    <div class="card"><h3>Sobrancelha</h3><p>Alinhamento preciso na navalha.</p><div class="preco">R$ 15</div></div>
+    <div class="card"><h3>Pigmentação</h3><p>Cobertura e definição do corte e da barba.</p><div class="preco">R$ 30</div></div>
+  </div>
+</section>
+
+<section id="galeria" class="secao fundo">
+  <p class="detalhe">GALERIA</p>
+  <h2>Trabalhos <span>Recentes</span></h2>
+  <div class="galeria">
+    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600" alt="Corte masculino">
+    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=600" alt="Barbearia">
+    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600" alt="Degradê">
+    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600" alt="Barba">
+    <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600" alt="Acabamento">
+    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600" alt="Navalha">
+  </div>
+</section>
+
+<section id="sobre" class="secao sobre">
+  <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=800" alt="Interior da barbearia">
+  <div>
+    <p class="detalhe">SOBRE NÓS</p>
+    <h2>Tradição e <span>Precisão</span></h2>
+    <p>Na Barbearia Imperial, cada detalhe importa. Ambiente confortável, atendimento pontual e profissionais que entendem do seu estilo.</p>
+    <p>Aqui você não faz só um corte. Você sai com presença.</p>
+  </div>
+</section>
+
+<section id="barbeiros" class="secao fundo">
+  <p class="detalhe">NOSSA EQUIPE</p>
+  <h2>Conheça os <span>Barbeiros</span></h2>
+  <div class="grade">
+    <div class="card barbeiro"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Rafael"><h3>Rafael "Mestre"</h3><p>Especialista em degradê</p></div>
+    <div class="card barbeiro"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Diego"><h3>Diego Santos</h3><p>Especialista em barba e navalha</p></div>
+    <div class="card barbeiro"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400" alt="Lucas"><h3>Lucas Almeida</h3><p>Especialista em social e tesoura</p></div>
+  </div>
+</section>
+
+<section class="secao info">
+  <div><h3>🕐 Horários</h3><p>Segunda a sexta: 9h às 20h</p><p>Sábado: 8h às 18h</p><p>Domingo: fechado</p></div>
+  <div><h3>📍 Endereço</h3><p>Av. Principal, 1234 - Centro</p><p>Estacionamento no local</p></div>
+</section>
+
+<section id="agendar" class="agendar">
+  <h2>Pronto pra sair <span>Imperial?</span></h2>
+  <p>Chama no WhatsApp e garante seu horário.</p>
+  <a class="botao" href="https://wa.me/5591999999999?text=Olá! Gostaria de agendar um horário." target="_blank">AGENDAR PELO WHATSAPP</a>
+</section>
+
+<footer>
+  <div class="logo">BARBEARIA <span>IMPERIAL</span></div>
+  <p>@barbearia.imperial</p>
+  <p>© 2026 Barbearia Imperial. Todos os direitos reservados.</p>
+</footer>
+<script>
+const observador = new IntersectionObserver((itens) => {
+  itens.forEach(item => {
+    if (item.isIntersecting) {
+      item.target.classList.add('apareceu');
+    }
+  });
+}, { threshold: 0.15 });
+
+document.querySelectorAll('.secao h2, .card, .galeria img, .sobre img, .sobre div, .info div, .agendar h2, .agendar p').forEach((el, i) => {
+  el.classList.add('revelar');
+  el.style.transitionDelay = (i % 3) * 0.15 + 's';
+  observador.observe(el);
+});
+</script>
+</body>
+</html>

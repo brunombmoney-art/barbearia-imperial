@@ -1,0 +1,132 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#14110F;color:#F2E8D5}
+span{color:#D9A441}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:#0d0b09;position:sticky;top:0;z-index:10}
+.logo{font-size:22px;font-weight:bold;letter-spacing:2px}
+nav a{color:#F2E8D5;text-decoration:none;margin-left:25px}
+nav a:hover{color:#D9A441}
+.botao-menu{background:#D9A441;color:#14110F!important;padding:10px 20px;border-radius:30px;font-weight:bold}
+.inicio{text-align:center;padding:130px 20px;background:linear-gradient(rgba(20,17,15,.82),rgba(20,17,15,.95)),url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1600') center/cover}
+.detalhe{color:#D9A441;letter-spacing:4px;font-size:13px;margin-bottom:18px;text-align:center}
+.inicio .detalhe{margin-bottom:20px}
+.inicio h1{font-size:68px;line-height:1.1;margin-bottom:22px}
+.texto{color:#cbbfa8;max-width:560px;margin:0 auto 38px;font-size:18px;line-height:1.6}
+.botao{display:inline-block;background:#D9A441;color:#14110F;text-decoration:none;padding:16px 38px;border-radius:30px;font-weight:bold;letter-spacing:1px}
+.botao:hover{background:#6B4F3A;color:#F2E8D5}
+.secao{padding:90px 8%;text-align:center}
+.secao h2,.agendar h2{font-size:42px;margin-bottom:50px}
+.fundo{background:#1d1712}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1100px;margin:auto}
+.card{background:#3A2E28;padding:36px 28px;border-radius:16px;border:1px solid #6B4F3A}
+.card h3{font-size:22px;margin-bottom:12px}
+.card p{color:#cbbfa8;line-height:1.6}
+.preco{font-size:32px;font-weight:bold;color:#D9A441;margin-top:20px}
+.destaque{border:2px solid #D9A441;transform:scale(1.04)}
+.selo{color:#D9A441!important;font-size:12px;letter-spacing:3px;font-weight:bold;margin-bottom:12px}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:auto}
+.galeria img{width:100%;height:280px;object-fit:cover;border-radius:14px}
+.sobre{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;text-align:left;max-width:1200px;margin:auto}
+.sobre .detalhe{text-align:left}
+.sobre h2{margin-bottom:24px}
+.sobre p{color:#cbbfa8;line-height:1.8;margin-bottom:16px}
+.sobre img{width:100%;height:420px;object-fit:cover;border-radius:16px}
+.barbeiro img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:3px solid #D9A441;margin-bottom:20px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:900px;margin:auto}
+.info h3{color:#D9A441;font-size:24px;margin-bottom:16px}
+.info p{color:#cbbfa8;margin-bottom:8px}
+.agendar{text-align:center;padding:100px 20px;background:#3A2E28}
+.agendar h2{margin-bottom:16px}
+.agendar p{color:#cbbfa8;margin-bottom:34px;font-size:18px}
+footer{text-align:center;padding:45px 20px;background:#0d0b09;color:#a99a83}
+footer .logo{margin-bottom:14px;color:#F2E8D5}
+footer p{margin-bottom:8px}
+@media(max-width:800px){
+  nav{display:none}
+  .inicio h1{font-size:44px}
+  .grade,.galeria,.sobre,.info{grid-template-columns:1fr}
+  .destaque{transform:none}
+}
+/* ANIMAÇÕES */
+@keyframes subir{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.inicio .detalhe{animation:subir .8s ease both}
+.inicio h1{animation:subir .8s ease .2s both}
+.inicio .texto{animation:subir .8s ease .4s both}
+.inicio .botao{animation:subir .8s ease .6s both}
+
+@keyframes pulsar{
+  0%{box-shadow:0 0 0 0 rgba(217,164,65,.6)}
+  100%{box-shadow:0 0 0 22px rgba(217,164,65,0)}
+}
+.agendar .botao{animation:pulsar 1.6s ease-out infinite}
+
+.card{transition:transform .3s ease,border-color .3s ease}
+.card:hover{transform:translateY(-10px);border-color:#D9A441}
+.destaque:hover{transform:scale(1.04) translateY(-10px)}
+
+.galeria img{transition:transform .4s ease}
+.galeria img:hover{transform:scale(1.05)}
+
+.botao{transition:transform .3s ease,background .3s ease}
+.botao:hover{transform:scale(1.06)}
+
+nav a{transition:color .3s ease}
+/* ANIMAÇÃO AO ROLAR */
+.revelar{opacity:0;transform:translateY(50px);transition:opacity .8s ease,transform .8s ease}
+.revelar.apareceu{opacity:1;transform:translateY(0)}
+.destaque.revelar.apareceu{transform:scale(1.04)}
+/* CELULAR COMPACTO */
+@media(max-width:800px){
+  header{padding:16px 6%}
+  .logo{font-size:18px}
+  .inicio{padding:80px 20px}
+  .inicio h1{font-size:40px}
+  .texto{font-size:16px;margin-bottom:28px}
+  .secao{padding:55px 6%}
+  .secao h2,.agendar h2{font-size:30px;margin-bottom:32px}
+  .grade{gap:16px}
+  .card{padding:24px 20px}
+  .preco{font-size:26px;margin-top:12px}
+  .galeria{grid-template-columns:1fr 1fr;gap:12px}
+  .galeria img{height:160px}
+  .sobre{gap:28px}
+  .sobre img{height:260px}
+  .barbeiro img{width:110px;height:110px}
+  .info{gap:8px}
+  .agendar{padding:65px 20px}
+  footer{padding:32px 20px}
+}
+/* CELULAR AINDA MAIS COMPACTO */
+@media(max-width:800px){
+  .inicio{padding:60px 20px}
+  .secao{padding:42px 5%}
+  #servicos .grade{grid-template-columns:1fr 1fr;gap:12px}
+  #servicos .card{padding:18px 14px}
+  #servicos .card h3{font-size:16px}
+  #servicos .card p{font-size:13px;line-height:1.4}
+  #servicos .preco{font-size:20px}
+  .selo{font-size:10px}
+  #barbeiros .grade{gap:12px}
+  #barbeiros .card{padding:20px 14px}
+  .revelar{transform:translateY(25px);transition-delay:0s!important}
+}
+/* BARBEIROS EM LINHAS NO CELULAR */
+@media(max-width:800px){
+  #barbeiros .grade{grid-template-columns:1fr;gap:12px}
+  #barbeiros .barbeiro{display:flex;align-items:center;text-align:left;gap:16px;padding:16px 18px}
+  #barbeiros .barbeiro img{width:70px;height:70px;margin:0;flex-shrink:0}
+  #barbeiros .barbeiro h3{font-size:18px;margin-bottom:4px}
+  #barbeiros .barbeiro p{font-size:14px}
+}
+/* MENU CELULAR */
+.menu-celular{display:none;background:none;border:none;color:#D9A441;font-size:28px;cursor:pointer}
+@media(max-width:800px){
+  .menu-celular{display:block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:#0d0b09;flex-direction:column;padding:10px 6% 22px}
+  nav.aberto{display:flex}
+  nav a{margin:12px 0;font-size:18px}
+  .botao-menu{text-align:center}
+}
